@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.lyrics-container {
+    width: 900px;
+    margin: auto;
+    text-align: center;
+    background-color: lightblue;
+    padding: 50px;
+}
+
+.info-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid black;
+    padding: 10px;
+    width: fit-content;
+    margin-top: 20px;
+}
+
+.info-box img {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+.info-box p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.info-box a {
+    color: blue;
+    text-decoration: underline;
+}
